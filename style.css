@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1487px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.trafalgar_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 130px;
+}
+
+/* .trafalgar_ong{
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} */
+.lllll {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    color: #1f1534;
+}
+
+.li {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    color: #1f1534;
+    opacity: 0.5;
+}
+
+.you_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 84px;
+}
+
+.you_chap h2 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 117%;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+.you_chap p {
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 21px;
+    line-height: 152%;
+    color: #7d7987;
+    margin-bottom: 45px;
+}
+
+.you_chap button {
+    border-radius: 40px;
+    fill: #458ff6;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 333%;
+    color: #fff;
+    width: 200px;
+    height: 60px;
+    background-color: #458ff6;
+    ;
+}
+
+.you_chap {
+    width: 445px;
+
+}
+
+.our_wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 34px;
+}
+
+.sarlavha h4 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 156%;
+    color: #000;
+    text-align: center;
+    margin-bottom: 61px;
+
+}
+
+.you {
+    margin-bottom: 172px;
+}
+
+.sarlavha p {
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 167%;
+    text-align: center;
+    color: #7d7987;
+    margin-bottom: 80px;
+}
+
+.dori_card {
+    border-radius: 20px;
+    width: 350px;
+    height: 354px;
+    box-shadow: 10px 40px 50px 0 rgba(229, 233, 246, 0.4);
+    background: #fff;
+    margin-bottom: 37px;
+
+}
+
+.dori_card h4 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 233%;
+    color: #000;
+    margin-top: 22px;
+}
+
+.dori_card p {
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 175%;
+    color: #7d7987;
+}
+
+.sarlavha {
+    width: 952px;
+    margin: 0 auto;
+}
+
+.class {
+    border: 1.40px solid #458ff6;
+    border-radius: 55px;
+    width: 200px;
+    height: 56px;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 333%;
+    color: #458ff6;
+    display: block;
+    margin: 0 auto;
+    margin-top: 69px;
+    background-color: white ;
+
+}
